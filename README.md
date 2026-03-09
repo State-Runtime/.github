@@ -1,9 +1,6 @@
 
 ![sr-wordmark-v3](https://github.com/user-attachments/assets/5ff57b9c-ef89-4c8d-8ad1-55a11c67f696)<svg width="860" height="240" viewBox="0 0 860 240" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <style>
-      @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;700;900&amp;display=swap');
-    </style>
     <radialGradient id="bg2" cx="14%" cy="50%" r="44%">
       <stop offset="0%" stop-color="#0C0F24"/>
       <stop offset="100%" stop-color="#050609"/>
@@ -57,27 +54,6 @@
     </g>
 
   <line x1="252" y1="36" x2="252" y2="204" stroke="#1C2245" stroke-width="1.2"/>
-
-  <!-- STATE — white, heavy -->
-  <text
-    x="284" y="132"
-    font-family="'Outfit', 'Trebuchet MS', sans-serif"
-    font-size="62"
-    font-weight="900"
-    fill="#FFFFFF"
-    letter-spacing="-1"
-  >STATE</text>
-
-  <!-- RUNTIME — white, bolder + bigger than STATE -->
-  <text
-    x="284" y="202"
-    font-family="'Outfit', 'Trebuchet MS', sans-serif"
-    font-size="74"
-    font-weight="900"
-    fill="#FFFFFF"
-    letter-spacing="-2"
-  >RUNTIME</text>
-</svg>
 
 # State Runtime
 
